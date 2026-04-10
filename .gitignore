@@ -1,0 +1,27 @@
+# ===== BACKEND (Laravel) =====
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/vendor/
+backend/storage/app/public/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/bootstrap/cache/*
+backend/public/storage
+backend/.phpunit.result.cache
+backend/node_modules/
+
+# ===== FRONTEND (Nuxt) =====
+frontend/node_modules/
+frontend/.nuxt/
+frontend/.output/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# ===== UMUM =====
+.DS_Store
+Thumbs.db
+*.log
